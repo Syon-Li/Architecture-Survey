@@ -58,6 +58,7 @@ A summarization of the development of model architecture
         - Cross-decoder adoptes Full attention and Sparse Attention.
     
     - MiMiMo
+        - https://arxiv.org/abs/2612.13385v1
         - Adopts HySparse2 architecture
         - Loop the self-decoder part
 
