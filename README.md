@@ -133,6 +133,6 @@ A summarization of the development of model architecture
     - YOCO & Loop
         - https://arxiv.org/abs/2604.01220
         - YOCO-U architecture. Loop the universal self-decoder.
-    - The rest cross-decoder left unchanged.
+        - The rest cross-decoder left unchanged.
 
 
