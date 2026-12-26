@@ -39,6 +39,14 @@ A summarization of the development of model architecture
 
 
 ### GLM:
+    - IndexCache
+        - https://arxiv.org/pdf/2603.12201
+        - Partitioning layers into a small set of Full layers that run their own indexers
+        - A majority of Shared layers that simply reuse the nearest Full layer’s top-k indices.
+
+    - GLM 5.3
+        - 
+        
     - GLM 5.4 
         - https://z.ai/blog/glm-5.4
         - Mid-training to loop
@@ -116,13 +124,16 @@ A summarization of the development of model architecture
 
 
 ### YOCO Line:
+    - Cross-Layer Attention
+        - https://arxiv.org/pdf/2405.12981
+        - KV caches reuse across layers
+        
     - YOCO (You Only Cache Once)
         - https://arxiv.org/abs/2405.05254
         - Proposes decoder-decoder architecture.
         - First L/2 layer generates global KV cache.
         - Latter cross-decoders reuses the global KV cache.
         - Save prefilling latency and memory footage.
-    
     
     - YOCO & Sparse Attn:
         - https://arxiv.org/pdf/2606.06467
